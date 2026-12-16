@@ -77,10 +77,10 @@
                 <p class="mb-2 text-sm font-bold uppercase tracking-[.18em] text-blue-700">A good fit when</p>
                 <h2 class="mb-4 text-2xl font-bold md:text-3xl">The work needs a focused, close-at-hand tool.</h2>
                 <p class="mb-5 leading-8 text-slate-600">A desktop application can be worth considering when staff need a dedicated workspace, access to local resources, support for specific devices, or core tasks that should remain available when connectivity is limited.</p>
-                <ul class="space-y-3 text-slate-700">
-                    <li class="flex gap-3"><i data-feather="check-circle" class="mt-1 shrink-0 text-blue-600"></i><span>Specialist workflows used throughout the workday</span></li>
-                    <li class="flex gap-3"><i data-feather="check-circle" class="mt-1 shrink-0 text-blue-600"></i><span>Local data capture or device-oriented tasks</span></li>
-                    <li class="flex gap-3"><i data-feather="check-circle" class="mt-1 shrink-0 text-blue-600"></i><span>A desktop companion to an existing web service</span></li>
+                <ul class="service-icon-list">
+                    <li><i data-feather="briefcase"></i><span>Specialist workflows used throughout the workday</span></li>
+                    <li><i data-feather="hard-drive"></i><span>Local data capture or device-oriented tasks</span></li>
+                    <li><i data-feather="monitor"></i><span>A desktop companion to an existing web service</span></li>
                 </ul>
             </article>
             <article class="service-content-card p-8 md:p-10">
@@ -145,6 +145,20 @@
         <section class="service-note mb-16 p-8 md:p-10">
             <h2 class="mb-3 text-2xl font-bold text-slate-900">Plan the operating environment early</h2>
             <p class="mb-0 max-w-4xl leading-8 text-slate-600">Supported operating systems, device policies, account permissions, and distribution channels affect the release plan. Sharing those constraints early helps us propose a realistic build and test approach rather than treating packaging as a last-minute task.</p>
+        </section>
+
+        <section class="mb-16">
+            <div class="service-section-heading">
+                <p>Testing across the details</p>
+                <h2>Check the application in the environment where it will actually run.</h2>
+                <p>Testing a desktop product means more than confirming that a window opens. The intended operating systems, devices, accounts, and update paths all inform what should be checked before release.</p>
+            </div>
+            <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+                <article class="service-step-card"><span class="service-step-number"><i data-feather="monitor"></i></span><h3 class="mb-2 text-lg font-bold text-slate-900">Platform behavior</h3><p class="mb-0 leading-7 text-slate-600">Review installation and core workflows on the operating systems included in scope.</p></article>
+                <article class="service-step-card"><span class="service-step-number"><i data-feather="lock"></i></span><h3 class="mb-2 text-lg font-bold text-slate-900">Access and permissions</h3><p class="mb-0 leading-7 text-slate-600">Confirm that local files, devices, and user roles behave as expected.</p></article>
+                <article class="service-step-card"><span class="service-step-number"><i data-feather="wifi"></i></span><h3 class="mb-2 text-lg font-bold text-slate-900">Network changes</h3><p class="mb-0 leading-7 text-slate-600">Exercise online, disconnected, and reconnecting states when the app depends on a service.</p></article>
+                <article class="service-step-card"><span class="service-step-number"><i data-feather="package"></i></span><h3 class="mb-2 text-lg font-bold text-slate-900">Install and update</h3><p class="mb-0 leading-7 text-slate-600">Check the distribution approach and how users receive future versions.</p></article>
+            </div>
         </section>
 
         <section class="mb-16">

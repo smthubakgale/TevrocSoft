@@ -37,6 +37,10 @@
         .wa-section-heading > p:first-child { margin-bottom:.65rem; color:#087e4d; font-size:.75rem; font-weight:800; letter-spacing:.18em; text-transform:uppercase; }
         .wa-section-heading h2 { margin-bottom:1rem; color:#0f172a; font-size:clamp(1.75rem,4vw,2.5rem); font-weight:800; letter-spacing:-.035em; line-height:1.15; }
         .wa-section-heading > p:last-child { color:#475569; font-size:1.0625rem; line-height:1.8; }
+        .wa-icon-list { display:grid; gap:.85rem; margin:0; padding:0; list-style:none; }
+        .wa-icon-list li { display:flex; align-items:flex-start; gap:.85rem; color:#475569; line-height:1.7; }
+        .wa-icon-list li > svg { width:1.9rem; height:1.9rem; flex:0 0 1.9rem; margin-top:.05rem; padding:.42rem; border:1px solid #bbf7d0; border-radius:.65rem; background:#f0fdf4; color:#087e4d; stroke-width:2; }
+        .wa-icon-list strong { color:#0f172a; }
         .wa-cta { position:relative; overflow:hidden; border-radius:1.5rem; background:radial-gradient(circle at 88% 20%,rgba(74,222,128,.2),transparent 18rem),linear-gradient(125deg,#063b2b,#087e4d 70%,#12a05b); padding:clamp(2rem,5vw,3rem); color:white; box-shadow:0 24px 60px rgba(6,59,43,.2); }
         .wa-cta h2 { color:white; font-size:clamp(1.75rem,4vw,2.25rem); font-weight:800; line-height:1.2; }
         .wa-cta p { color:#dcfce7; line-height:1.75; }
@@ -82,10 +86,10 @@
                 <p class="mb-2 text-sm font-bold uppercase tracking-[.18em] text-green-700">Designed around your business</p>
                 <h2 class="mb-5 text-2xl font-bold text-slate-900 md:text-3xl">A conversation flow that sounds like you.</h2>
                 <p class="leading-8 text-slate-600">We start by understanding what customers ask, what information is safe and useful to share, and where a conversation should go next. Then we shape the prompts, routes, and handoff points around your real service process—not a one-size-fits-all script.</p>
-                <ul class="mt-5 space-y-3 text-slate-700">
-                    <li class="flex gap-3"><i data-feather="check-circle" class="mt-1 shrink-0 text-green-700"></i><span>Clear language and helpful response paths</span></li>
-                    <li class="flex gap-3"><i data-feather="check-circle" class="mt-1 shrink-0 text-green-700"></i><span>Relevant menus and enquiry capture</span></li>
-                    <li class="flex gap-3"><i data-feather="check-circle" class="mt-1 shrink-0 text-green-700"></i><span>Thoughtful handling for requests outside the bot’s scope</span></li>
+                <ul class="wa-icon-list mt-5">
+                    <li><i data-feather="message-circle"></i><span>Clear language and helpful response paths</span></li>
+                    <li><i data-feather="list"></i><span>Relevant menus and enquiry capture</span></li>
+                    <li><i data-feather="user-check"></i><span>Thoughtful handling for requests outside the bot’s scope</span></li>
                 </ul>
             </article>
             <article class="rounded-3xl bg-green-950 p-8 text-white shadow-lg md:p-10">
@@ -147,6 +151,19 @@
                 <p class="mb-4 leading-8 text-slate-600">When a conversation moves to your team, the handoff should preserve useful context where the platform and agreed process allow it. Tell the customer what happens next and avoid asking again for details they have already provided.</p>
                 <p class="mb-0 leading-8 text-slate-600">Availability, routing methods, and conversation history depend on the selected WhatsApp setup and any connected support tools.</p>
             </article>
+        </section>
+
+        <section class="mb-16">
+            <div class="wa-section-heading">
+                <p>Make conversations easier to manage</p>
+                <h2>Design for the customer—and for the team replying afterward.</h2>
+                <p>The best chatbot flow is not necessarily the longest one. Keep each step focused, ask only for useful details, and make the transition to a person clear when the customer’s request needs more attention.</p>
+            </div>
+            <div class="grid gap-5 md:grid-cols-3">
+                <article class="wa-card p-6"><div class="wa-card-icon mb-4"><i data-feather="message-square"></i></div><h3 class="mb-2 text-xl font-bold text-slate-900">Use plain language</h3><p class="mb-0 leading-7 text-slate-600">Offer familiar words and short prompts so a customer can quickly tell what the bot can help with.</p></article>
+                <article class="wa-card p-6"><div class="wa-card-icon mb-4"><i data-feather="clipboard"></i></div><h3 class="mb-2 text-xl font-bold text-slate-900">Ask only what is needed</h3><p class="mb-0 leading-7 text-slate-600">Collect details that help answer or route the enquiry, and explain the purpose where it is not obvious.</p></article>
+                <article class="wa-card p-6"><div class="wa-card-icon mb-4"><i data-feather="user-plus"></i></div><h3 class="mb-2 text-xl font-bold text-slate-900">Make the handoff visible</h3><p class="mb-0 leading-7 text-slate-600">Set expectations for what happens next and which team or channel will continue the conversation.</p></article>
+            </div>
         </section>
 
         <section class="wa-cta text-center">
